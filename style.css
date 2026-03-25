@@ -1,0 +1,39 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+:root {
+  --bg: #0e0e12;
+  --surface: #1a1a22;
+  --surface2: #24242f;
+  --accent: #c8f542;
+  --accent-dim: #9bbf2e;
+  --danger: #ff4f6a;
+  --text: #f0f0f0;
+  --text-muted: #888;
+  --border: #2e2e3a;
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+ 
+html, body {
+  min-height: 100%;
+}
+ 
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  padding-bottom: 60px;
+}
+ 
+/* ===== MAIN CONTAINER ===== */
+main {
+  padding: 20px 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
