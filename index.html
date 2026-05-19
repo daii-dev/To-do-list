@@ -1,72 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>To Do List</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <main>
-    <div class="add-form">
-      <h2>TO DO LIST</h2>
-      <div class="form-group">
-        <label for="task-title-input">Nombre tarea</label>
-        <input type="text" id="task-title-input" placeholder="Añade la tarea..." maxlength="100" />
-      </div>
-      <div class="form-group">
-        <label for="task-desc-input">Descripción</label>
-        <textarea id="task-desc-input" placeholder="Añade más detalles..." maxlength="300"></textarea>
-      </div>
-      <div class="form-group">
-        <label for="task-date-input">Fecha límite</label>
-        <input type="date" id="task-date-input" />
-      </div>
-      <button class="btn-add" id="btn-add-task">AÑADIR TAREA A LA LISTA</button>
-    </div>
-
-    <div class="stats">
-      <div class="stat-chip"><span id="stat-total">0</span>Total</div>
-      <div class="stat-chip"><span id="stat-done">0</span>Hechas</div>
-      <div class="stat-chip"><span id="stat-pending">0</span>Pendientes</div>
-    </div>
-
-    <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">Todas</button>
-      <button class="filter-btn" data-filter="pending">Pendientes</button>
-      <button class="filter-btn" data-filter="done">Completadas</button>
-    </div>
-
-    <div id="task-list"></div>
-
-  </main>
-
-  <div class="modal-overlay" id="edit-modal">
-    <div class="modal">
-      <h2>Editar tarea</h2>
-      <div class="form-group">
-        <label for="edit-title">Titulo</label>
-        <input type="text" id="edit-title" maxlength="100" />
-      </div>
-      <div class="form-group">
-        <label for="edit-desc">Descripción</label>
-        <textarea id="edit-desc" maxlength="300"></textarea>
-      </div>
-      <div class="form-group">
-        <label for="edit-date">Fecha</label>
-        <input type="date" id="edit-date" />
-      </div>
-      <div class="modal-actions">
-        <button class="btn-cancel" id="btn-cancel-edit">Cancelar</button>
-        <button class="btn-save" id="btn-save-edit">Guardar cambios</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="toast" id="toast"></div>
-
-  <script src="eventos.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List React</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
